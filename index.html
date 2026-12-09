@@ -220,9 +220,8 @@ function roundH(){
  return sb()+`<div class="qc"><p class="mut">Réponse en ${esc(S.q.u)}</p><p class="q">${esc(S.q.q)}</p>${S.q.e?`<p class="mut">Carte à effet : le perdant de cette manche ${esc(S.q.e)}.</p>`:""}</div>
 <div class="card"><p class="mut">${L===null?"Première mise":"Dernière mise, par "+esc(S.bids[S.bids.length-1].n)}</p><div class="bid"><p class="big">${L===null?"—":fmt(L)}</p></div><p class="hist">${hist}</p></div>
 <div class="card"><h2>À ${esc(p.name)} de jouer</h2>
-<p class="mut">Mise minimale : <b>${fmt(mn)}</b>${S.range?` · fourchette imposée : ${fmt(S.range.lo)} à ${fmt(S.range.hi)}`:""}${m==="miroir"?" · Miroir : mêmes chiffres, ordre libre":""}</p>
+<p class="mut">Mise minimale : <b>${fmt(mn)}</b>${m==="miroir"?" · Miroir : mêmes chiffres, ordre libre":""}</p>
 <input type="number" id="bid" inputmode="numeric" min="1" step="1" placeholder="Ta mise" aria-label="Ta mise">
-${m==="fourchette"?`<div class="row" style="margin-top:8px"><input type="number" id="lo" inputmode="numeric" placeholder="Fourchette : de" aria-label="Début de fourchette"><input type="number" id="hi" inputmode="numeric" placeholder="à" aria-label="Fin de fourchette"></div>`:""}
 <p class="err" role="alert">${esc(S.err)}</p>
 <div class="row"><button class="btn pri grow" data-a="bid">Surenchérir</button><button class="btn red grow" data-a="acc" ${L===null?"disabled":""}>Flambeur !</button></div>
 <div class="row" style="margin-top:10px"><button class="btn" data-a="jk">Mes jokers (${p.jk.length})</button>${m?`<button class="btn" data-a="nomode">Annuler le joker</button>`:""}</div>
@@ -263,7 +262,7 @@ function endH(){
 }
 
 function render(){
- const keep=["#bid","#lo","#hi"].map(x=>[x,($(x)||{}).value]);
+ const keep=["#bid"].map(x=>[x,($(x)||{}).value]);
  const app=$("#app");
  if(S.screen==="setup") app.innerHTML=setupH();
  else if(S.screen==="suggest") app.innerHTML=suggestH();
@@ -276,16 +275,13 @@ function render(){
 }
 
 function bid(){
- const p=S.players[S.cur],L=last(),m=S.mode,v=/^\d{1,13}$/.test($("#bid").value.trim())?parseInt($("#bid").value,10):NaN;let e="",nr=null;
+ const p=S.players[S.cur],L=last(),m=S.mode,v=/^\d{1,13}$/.test($("#bid").value.trim())?parseInt($("#bid").value,10):NaN;let e="";
  if(!(v>=1))e="Entre un nombre entier à partir de 1 (13 chiffres au maximum).";
  else if(L!==null){if(m==="miroir"){if(sig(v)!==sig(L))e="Utilise exactement les chiffres de la dernière mise."}
   else if(v<(m==="inflation"?L:minRaise(L)))e=`Mise minimale : ${fmt(m==="inflation"?L:minRaise(L))}.`}
- if(!e&&S.range&&(v<S.range.lo||v>S.range.hi))e=`Reste dans la fourchette imposée : ${fmt(S.range.lo)} à ${fmt(S.range.hi)}.`;
- if(!e&&m==="fourchette"){const lo=parseInt($("#lo").value,10),hi=parseInt($("#hi").value,10);
-  if(!(lo>=minRaise(v)))e=`La fourchette doit commencer à ${fmt(minRaise(v))} ou plus.`;else if(!(hi>=lo))e="La fin de fourchette doit être au moins égale au début.";else nr={lo,hi}}
  if(e){S.err=e;render();return;}
  if(m)p.jk.splice(p.jk.indexOf(m),1);
- S.bids.push({n:p.name,v});S.last=S.cur;S.range=nr;S.cur=(S.cur+1)%S.players.length;S.mode=null;S.showJk=false;S.err="";["#bid","#lo","#hi"].forEach(x=>{const el=$(x);if(el)el.value=""});render();
+ S.bids.push({n:p.name,v});S.last=S.cur;S.cur=(S.cur+1)%S.players.length;S.mode=null;S.showJk=false;S.err="";const el=$("#bid");if(el)el.value="";render();
 }
 
 function readF(){const g=i=>($(i)||{}).value||"";S.f={q:g("#nq"),u:g("#nu"),a:g("#na"),s:g("#ns"),e:g("#ne"),v:$("#nv")&&$("#nv".checked)};}
