@@ -318,6 +318,307 @@
     "u": "€",
     "a": 21,
     "s": "UR Silk"
-  }
+  },
+    {
+      "id": "base-046",
+      "q": "Combien de kilos de charge Eddie Hall a-t-il soulevés lors de son record du monde de soulevé de terre en 2016 ?",
+      "u": "kg",
+      "a": 500,
+      "s": "https://monbagageculturel.com/record-du-monde-insolite/"
+    },
+    {
+      "id": "base-047",
+      "q": "Combien de tonnes de vêtements la France jette-t-elle environ chaque année ?",
+      "u": "tonnes",
+      "a": 750000,
+      "s": "https://www.letribunaldunet.fr/insolite/12000-objets-foyer-francais-moyen.html"
+    },
+    {
+      "id": "base-048",
+      "q": "Combien de tonnes d'oranges sont lancées chaque année lors de la bataille d'oranges d'Ivrea en Italie ?",
+      "u": "tonnes",
+      "a": 900,
+      "s": "https://www.ef.fr/blog/language/plus-de-faits-pour-paraitre-cultive/"
+    },
+    {
+      "id": "base-049",
+      "q": "Combien de litres d'eau faut-il environ pour faire pousser un seul avocat ?",
+      "u": "litres",
+      "a": 272,
+      "s": "https://www.ef.fr/blog/language/plus-de-faits-pour-paraitre-cultive/"
+    },
+    {
+      "id": "base-050",
+      "q": "Combien de fois un dormeur se retourne-t-il en moyenne dans son lit chaque nuit ?",
+      "u": "fois",
+      "a": 40,
+      "s": "https://www.planetoscope.com/insolite"
+    },
+    {
+      "id": "base-051",
+      "q": "Combien de kilomètres en moyenne un client parcourt-il pour se rendre dans un hébergement insolite ?",
+      "u": "km",
+      "a": 210,
+      "s": "https://www.esprit-insolite.com/chiffres-cles-marche-de-linsolite/"
+    },
+    {
+      "id": "base-052",
+      "q": "Combien de boules de glace l’Italien Dimitri Panciera a-t-il réussi à faire tenir en équilibre sur un seul cornet pour battre le record du monde ?",
+      "u": "boules",
+      "a": 121,
+      "s": "https://lesdebrouillards.com/quoi-de-neuf/les-records-guinness-les-plus-fous/"
+    },
+    {
+      "id": "base-053",
+      "q": "Combien d'objets souvenirs Pokémon possédait la Britannique Lisa Courtney dans sa collection record ?",
+      "u": "objets",
+      "a": 25000,
+      "s": "https://lesdebrouillards.com/quoi-de-neuf/les-records-guinness-les-plus-fous/"
+    },
+    {
+      "id": "base-054",
+      "q": "À quelle distance en mètres l'Américain David Smith Jr a-t-il été propulsé par un canon lors de son record du monde ?",
+      "u": "mètres",
+      "a": 59,
+      "s": "https://lesdebrouillards.com/quoi-de-neuf/les-records-guinness-les-plus-fous/"
+    },
+    {
+      "id": "base-055",
+      "q": "Combien de kilos pesait la courge verte la plus lourde du monde homologuée par le Guinness World Records ?",
+      "u": "kg",
+      "a": 981,
+      "s": "https://www.ado.fr/guinness-world-records-2023-decouvrez-le-top-5-des-records-les-plus-improbables"
+    },
+    {
+      "id": "base-056",
+      "q": "Combien d’épées Franz Huber a-t-il avalées simultanément pour établir son record ?",
+      "u": "épées",
+      "a": 28,
+      "s": "https://www.ado.fr/guinness-world-records-2023-decouvrez-le-top-5-des-records-les-plus-improbables"
+    },
+    {
+      "id": "base-057",
+      "q": "En combien de secondes le cascadeur Josef Tödtling a-t-il parcouru 200 mètres à vélo avec le corps en feu ?",
+      "u": "secondes",
+      "a": 49,
+      "s": "https://www.ado.fr/guinness-world-records-2023-decouvrez-le-top-5-des-records-les-plus-improbables"
+    },
+    {
+      "id": "base-058",
+      "q": "Combien de vélos ont été fabriqués en France en 2019 ?",
+      "u": "vélos",
+      "a": 500000,
+      "s": "https://www.intotheminds.com/blog/50-statistiques-france-francais/"
+    },
+    {
+      "id": "base-059",
+      "q": "Quel pourcentage des Français déclare être superstitieux ?",
+      "u": "%",
+      "a": 41,
+      "s": "https://www.intotheminds.com/blog/50-statistiques-france-francais/"
+    },
+    {
+      "id": "base-060",
+      "q": "Combien de châteaux environ sont à vendre en France ?",
+      "u": "châteaux",
+      "a": 1500,
+      "s": "https://www.intotheminds.com/blog/50-statistiques-france-francais/"
+    },
+    {
+      "id": "base-061",
+      "q": "Combien de minutes par jour un Français passe-t-il en moyenne à lire un livre ?",
+      "u": "minutes",
+      "a": 2,
+      "s": "https://www.intotheminds.com/blog/50-statistiques-france-francais/"
+    },
+    {
+      "id": "base-062",
+      "q": "Quel pourcentage des Français de 15 à 17 ans consulte son téléphone toutes les 10 minutes ?",
+      "u": "%",
+      "a": 76,
+      "s": "https://www.intotheminds.com/blog/50-statistiques-france-francais/"
+    },
+    {
+      "id": "base-063",
+      "q": "Combien de litres d’air un adulte moyen respire-t-il chaque jour ?",
+      "u": "litres",
+      "a": 15000,
+      "s": "https://www.planetoscope.com/insolite"
+    },
+    {
+      "id": "base-064",
+      "q": "Combien de nouveaux mots sont ajoutés à la langue anglaise chaque année ?",
+      "u": "mots",
+      "a": 5863,
+      "s": "https://www.planetoscope.com/insolite"
+    },
+    {
+      "id": "base-065",
+      "q": "Combien de mètres d’archives les administrations et le gouvernement français produisent-ils chaque jour ?",
+      "u": "mètres",
+      "a": 12,
+      "s": "https://www.planetoscope.com/insolite"
+    },
+    {
+      "id": "base-066",
+      "q": "Combien de souris de laboratoire sont vendues chaque jour dans le monde ?",
+      "u": "souris",
+      "a": 68500,
+      "s": "https://www.planetoscope.com/insolite"
+    },
+    {
+      "id": "base-067",
+      "q": "Combien de milliards de cellules meurent naturellement chaque jour dans le corps d’un adulte moyen ?",
+      "u": "milliards",
+      "a": 60,
+      "s": "https://www.planetoscope.com/insolite"
+    },
+    {
+      "id": "base-068",
+      "q": "Combien de tonnes de déjections canines environ sont laissées sur les trottoirs de Paris ?",
+      "u": "tonnes",
+      "a": 20,
+      "s": "https://www.planetoscope.com/insolite"
+    },
+    {
+      "id": "base-069",
+      "q": "Combien de cambriolages de logement ont été recensés en France en 2025 ?",
+      "u": "cambriolages",
+      "a": 211600,
+      "s": "https://www.planetoscope.com/insolite"
+    },
+    {
+      "id": "base-070",
+      "q": "Combien de paires de chaussettes environ un Français achète-t-il chaque année ?",
+      "u": "paires",
+      "a": 8,
+      "s": "https://www.planetoscope.com/insolite"
+    },
+    {
+      "id": "base-071",
+      "q": "Combien de mètres d’intestin grêle possède en moyenne un être humain adulte ?",
+      "u": "mètres",
+      "a": 6,
+      "s": "https://www.ef.fr/blog/language/plus-de-faits-pour-paraitre-cultive/"
+    },
+    {
+      "id": "base-072",
+      "q": "En combien de jours Vénus effectue-t-elle une rotation complète sur elle-même ?",
+      "u": "jours",
+      "a": 243,
+      "s": "https://www.ef.fr/blog/language/plus-de-faits-pour-paraitre-cultive/"
+    },
+    {
+      "id": "base-073",
+      "q": "Combien d'os possède un bébé humain à la naissance ?",
+      "u": "os",
+      "a": 300,
+      "s": "https://www.ef.fr/blog/language/plus-de-faits-pour-paraitre-cultive/"
+    },
+    {
+      "id": "base-074",
+      "q": "Combien de tonnes de pop-corn sont consommés chaque année dans les cinémas américains ?",
+      "u": "tonnes",
+      "a": 6000,
+      "s": "https://www.planetoscope.com/insolite"
+    },
+    {
+      "id": "base-075",
+      "q": "Combien de tonnes de miel sont produites chaque année dans le monde ?",
+      "u": "tonnes",
+      "a": 1800000,
+      "s": "https://www.planetoscope.com/insolite"
+    },
+    {
+      "id": "base-077",
+      "q": "Combien de grammes de chocolat sont consommés chaque année en Suisse par habitant ?",
+      "u": "grammes",
+      "a": 10500,
+      "s": "https://www.planetoscope.com/insolite"
+    },
+    {
+      "id": "base-078",
+      "q": "Combien de litres de lait produit une vache laitière en moyenne chaque jour ?",
+      "u": "litres",
+      "a": 25,
+      "s": "https://www.planetoscope.com/insolite"
+    },
+    {
+      "id": "base-079",
+      "q": "Combien de kilomètres de câbles sous-marins relient les continents ?",
+      "u": "km",
+      "a": 1400000,
+      "s": "https://www.planetoscope.com/insolite"
+    },
+    {
+      "id": "base-080",
+      "q": "Combien de millisecondes dure en moyenne un clignement d’œil humain ?",
+      "u": "millisecondes",
+      "a": 300,
+      "s": "https://www.ef.fr/blog/language/plus-de-faits-pour-paraitre-cultive/"
+    },
+    {
+      "id": "base-081",
+      "q": "Combien de marches faut-il gravir pour atteindre le sommet de la tour Eiffel par les escaliers ?",
+      "u": "marches",
+      "a": 1665,
+      "s": "https://monbagageculturel.com/record-du-monde-insolite/"
+    },
+    {
+      "id": "base-082",
+      "q": "Combien de kilomètres parcourait en moyenne un facteur à pied ou à vélo chaque jour en France ?",
+      "u": "km",
+      "a": 15,
+      "s": "https://www.planetoscope.com/insolite"
+    },
+    {
+      "id": "base-083",
+      "q": "Combien de tonnes de déchets plastiques sont déversées chaque année dans les océans ?",
+      "u": "tonnes",
+      "a": 11000000,
+      "s": "https://www.planetoscope.com/insolite"
+    },
+    {
+      "id": "base-084",
+      "q": "Combien d'heures de vidéo sont mises en ligne chaque minute sur YouTube ?",
+      "u": "heures",
+      "a": 500,
+      "s": "https://www.planetoscope.com/insolite"
+    },
+    {
+      "id": "base-085",
+      "q": "Combien de kilos pesait la plus grosse pizza du monde homologuée ?",
+      "u": "kg",
+      "a": 12000,
+      "s": "https://www.ado.fr/guinness-world-records-2023-decouvrez-le-top-5-des-records-les-plus-improbables"
+    },
+    {
+      "id": "base-086",
+      "q": "Combien de fois la foudre frappe-t-elle en moyenne chaque année en France ?",
+      "u": "fois",
+      "a": 1000000,
+      "s": "https://www.planetoscope.com/insolite"
+    },
+    {
+      "id": "base-087",
+      "q": "Combien de litres d’eau contient en moyenne une piscine olympique ?",
+      "u": "litres",
+      "a": 2500000,
+      "s": "https://www.ef.fr/blog/language/plus-de-faits-pour-paraitre-cultive/"
+    },
+    {
+      "id": "base-088",
+      "q": "Combien de tonnes de café sont consommées chaque année dans le monde ?",
+      "u": "tonnes",
+      "a": 10000000,
+      "s": "https://www.planetoscope.com/insolite"
+    },
+    {
+      "id": "base-089",
+      "q": "Combien de dents possède en moyenne un crocodile adulte ?",
+      "u": "dents",
+      "a": 68,
+      "s": "https://www.ef.fr/blog/language/plus-de-faits-pour-paraitre-cultive/"
+    }
   ]
 }
